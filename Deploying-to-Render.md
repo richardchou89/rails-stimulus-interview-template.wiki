@@ -23,3 +23,5 @@ to Git.
 
 ## On Render
 Copy `production.key` to `RAILS_MASTER_KEY` and deploy.
+
+![image](https://github.com/user-attachments/assets/d9600830-6398-4229-b728-090bf799db95)
