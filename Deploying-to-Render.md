@@ -1,3 +1,5 @@
+## On local
+
 ```
 bin/rails credentials:edit
 bin/rails credentials:edit -e development
@@ -18,3 +20,6 @@ staging.yml.enc
 production.yml.enc
 ```
 to Git.
+
+## On Render
+Copy `production.key` to `RAILS_MASTER_KEY` and deploy.
